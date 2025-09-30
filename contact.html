@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contacto - Reinforcement Learning</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="img/logo.png" alt="Logo RL" class="logo"/>
+        <h1>Reinforcement Learning</h1>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Inicio</a>
+        <a href="about.html">Acerca de</a>
+        <a href="contact.html" class="active">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="contact-wrap">
+      <article>
+        <h2>Contáctanos</h2>
+        <form id="contactForm">
+          <label for="name">Nombre *</label>
+          <input type="text" id="name" name="name" required />
+
+          <label for="email">Correo *</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="subject">Asunto *</label>
+          <input type="text" id="subject" name="subject" required />
+
+          <label for="message">Mensaje *</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+
+          <button type="submit">Enviar</button>
+        </form>
+
+        <p id="formResponse"></p>
+        <script>
+          document.getElementById("contactForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+            document.getElementById("formResponse").innerText =
+              "✅ Gracias, tu mensaje fue registrado (simulación).";
+            this.reset();
+          });
+        </script>
+      </article>
+
+      <aside>
+        <h4>Ubicación</h4>
+        <p>Facultad de Ingeniería - Universidad Tecnológica de Panamá</p>
+        <iframe src="https://www.google.com/maps" width="260" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Reinforcement Learning - Proyecto universitario.</p>
+    </div>
+  </footer>
+</body>
+</html>
